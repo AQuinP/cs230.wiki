@@ -1,0 +1,1 @@
+[(https://docs.google.com/document/d/1ei3fycSHb8a0RIK6y8QUU3EKVhfZPtNxJlj2wHP02mM/edit?tab=t.0)](url)
