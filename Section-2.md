@@ -8,7 +8,17 @@ Our company should avoid dishonesty, disrespect, poor communication, and careles
 
 # Section 2.C. Cultural Policy: Summary
 1. Teamwork
+***
+
 2.Trustworthy
+***
+
 3.Accountable
+***
+
 4.Transparent
+***
+
 5.Customer Privacy
+***
+
